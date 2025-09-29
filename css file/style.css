@@ -1,0 +1,450 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+iconify-icon {
+  /* margin-top: 5px; */
+  transition: 0.3s;
+}
+iconify-icon:hover {
+  color: #e10101;
+  cursor: pointer;
+}
+body {
+  background: #fffafa;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+.header-top {
+  background-color: #e10101;
+  color: #fff;
+  padding: 12px 0;
+}
+.header-top p {
+  font-size: 15px;
+  font-weight: 400;
+}
+.header-top .top-btn {
+  background: #fff;
+  color: #e10101;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+.header-top .top-btn:hover {
+  background: #e9dddd;
+}
+
+.main-navbar {
+  background: #fff;
+  border-bottom: 1px solid #eeeeeeb4;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  box-shadow: 6px 5px 16px 2px rgb(226 213 213 / 36%);
+}
+
+.main-navbar .logo {
+  max-height: 50px;
+}
+
+.nav-links a {
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #e10101;
+}
+
+/* 🔹 Cart Icon */
+.cart-icon {
+  font-size: 30px;
+  color: #333;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cart-icon:hover {
+  color: #e10101;
+}
+
+.main-navbar .nav-actions .button {
+  padding: 4px 8px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 4px;
+  outline: 1px solid #e10101;
+  transition: 0.4s !important;
+}
+.main-navbar .nav-actions .button:hover,
+.main-navbar .nav-actions .button:focus {
+  box-shadow: none;
+}
+
+.main-navbar .nav-actions .button:first-child {
+  background: #fff;
+  color: #e10101;
+  outline: 2px #e10101 solid;
+}
+.main-navbar .nav-actions .button1 {
+  background: #fff;
+  color: #e10101;
+  outline: 2px #e10101 solid;
+}
+.main-navbar .nav-actions .button1:hover,
+.main-navbar .nav-actions .button1:focus {
+  background: #e10101c7;
+  color: #fff;
+  outline: 2px #e10101 solid;
+}
+.main-navbar .nav-actions .button2 {
+  background: #e10101;
+  color: #fff;
+  outline: 2px #e10101 solid;
+}
+.main-navbar .nav-actions .button2:hover,
+.main-navbar .nav-actions .button2:focus {
+  background: #ffffffbe;
+  color: #e10101;
+  outline: 2px #e10101 solid;
+}
+
+/* main section starts here */
+
+.main-heading {
+  font-size: 64px;
+  font-weight: 700;
+  color: #e10101;
+  margin-bottom: 16px;
+}
+
+.main-row .main-para {
+  font-size: 24px;
+  font-weight: 300;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+.main-form {
+  height: 60px;
+  /* margin: 10px 12px; */
+  border: 1px solid #e10101;
+  border-radius: 10px;
+}
+.main-form input {
+  font-size: 18px !important  ;
+}
+.main-form input::placeholder {
+  /* padding-left: 10px; */
+  font-size: 18px;
+  font-weight: 400;
+  color: #999;
+}
+.main-form input:focus,
+.main-form input:active {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.main-form .button {
+  background: #c90505;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 0 10px 10px 0;
+  border: none;
+  transition: 0.3s;
+}
+.main-form .button:hover,
+.main-form .button:focus {
+  background: #ff0404;
+  color: #fff;
+  box-shadow: none;
+}
+.main-form #locate-icon {
+  margin-left: 40px;
+  box-shadow: 1px 0px 1px rgba(128, 128, 128, 0.596);
+  transition: 0.4s !important;
+}
+.main-form #locate-icon:hover {
+  color: #ff0505 !important;
+  box-shadow: 1px 1px 1px rgba(128, 128, 128, 0.76);
+}
+
+/*  carosuel section starts here */
+
+.carousel-section h2 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #e10101;
+  margin: 24px 0;
+  width: 400px !important;
+  text-align: center;
+}
+
+.carousel-card {
+  position: relative;
+}
+
+.carousel-card::after {
+  content: "";
+  transition: 0.3s linear;
+  background-color: #f2f2f2;
+  border-radius: 20px;
+  position: absolute;
+  width: 100%;
+  height: 80%;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+}
+
+/*  carosuel section ends here */
+
+/* about section */
+
+.about-section {
+  gap: 40px;
+}
+
+.about-section .common {
+  background-color: white;
+  padding: 15px 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.068);
+  transition: 0.3s;
+}
+.about-section .common:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.171);
+}
+#about-text h5 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 12px;
+}
+#about-text p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 12px;
+}
+#about-text .btn {
+  background: #c90505;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 10px 24px;
+  border-radius: 10px;
+  border: none;
+  transition: 0.3s;
+}
+#about-text .btn:hover,
+#about-text .btn:focus {
+  background: #ff0404;
+  color: #fff;
+  box-shadow: none;
+}
+/* ends about section */
+
+.service-section {
+  margin-top: 100px !important;
+}
+
+/* app download section starts here  */
+.app-download-section {
+  margin-top: 50px;
+  background: white;
+  padding: 50px;
+  height: 500px !important;
+}
+.app-download-section .scanner-area {
+  background: #e10101;
+  color: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  height: 400px !important;
+}
+.app-download-section .scanner-area h4 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.app-download-section .content2 {
+  padding: 10px;
+  background: white;
+  border-radius: 20px;
+}
+
+.app-download-section .content2 .img {
+  border: 4px solid #e10101;
+  border-radius: 20px;
+}
+.app-download-section .content2 .img img {
+  border-radius: 30px;
+  height: 180px !important;
+}
+.app-download-section .content2 p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #555;
+  margin: 20px 0;
+  text-align: center;
+}
+/* app download section ends here  */
+
+/* deliver location*/
+
+.deliver-to-section {
+  margin: 30px 0;
+}
+
+.deliver-to-section .location-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.deliver-to-section .location-card:hover {
+  transform: translateY(-5px);
+}
+
+.deliver-to-section .location-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.deliver-to-section .location-card:hover .location-image {
+  transform: scale(1.1);
+}
+
+.deliver-to-section .location-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 20px;
+}
+
+.deliver-to-section .location-card:hover .location-overlay {
+  opacity: 1;
+}
+
+.deliver-to-section .location-overlay h5 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.deliver-to-section .location-overlay p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.deliver-to-section .showMore a {
+  background: #c90505;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 300 !important;
+  padding: 10px 24px;
+  border-radius: 10px;
+  border: none;
+  transition: 0.3s;
+}
+.deliver-to-section .showMore a:hover,
+.deliver-to-section .showMore a:focus {
+  background: #ff0404;
+  color: #fff;
+  box-shadow: none;
+}
+
+footer {
+  background: #33333307;
+  padding: 80px 0px;
+  margin-top: 40px;
+}
+
+footer .f-logo {
+  max-height: 50px;
+  margin-bottom: 30px;
+}
+
+footer .f-para p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555555e3;
+  margin-bottom: 20px;
+}
+
+footer .f-link li a {
+  font-size: 16px;
+  color: #555555e3;
+  display: block;
+  transition: 0.3s;
+}
+footer .f-link li a:hover {
+  color: #e10101;
+  /* text-decoration: underline; */
+}
+
+footer .border-bottom {
+  height: 3px;
+  width: 100%;
+  background: radial-gradient(circle, #e10101, transparent);
+}
+
+/* navbar.. */
+
+.main-navbar {
+  transition: all 0.3s ease;
+}
+
+/* Fixed navbar styling */
+.fixed-navbar {
+  position: fixed;
+  top: -100px;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+  background: #343a40;
+  transition: top 0.5s ease-in-out;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fixed-navbar.show {
+  top: 0;
+}
+
+/* main section ends here */

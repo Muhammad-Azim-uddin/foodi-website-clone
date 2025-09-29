@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie website clone</title>
+  <link rel="stylesheet" href="./css file/bootstrap.min.css">
+  <!-- <link rel="stylesheet" href="./css file/slick.css"> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css">
+  <link rel="stylesheet" href="./css file/responsive.css">
+  <link rel="stylesheet" href="./css file/style.css">
+</head>
+
+<body>
+  <header class="position">
+    <div class="header-top">
+      <div class="container d-flex justify-content-center align-items-center gap-2">
+        <p>Do you need a business account?</p>
+        <a href="#" class="top-btn">Signup Now</a>
+      </div>
+    </div>
+
+    <!-- 🔹 Main Navbar -->
+    <nav class="main-navbar navbar py-3 py-lg-0  ">
+      <div class="container d-flex align-items-center justify-content-between">
+
+        <!-- Logo -->
+        <a href="#" class="navbar-brand">
+          <img src="./image/logo.svg" alt="Logo" class="img-fluid logo">
+        </a>
+        <!-- Navigation Links and Actions -->
+        <div class="d-flex align-items-center gap-4 nav-actions">
+          <iconify-icon icon="mdi:cart" class="cart-icon"></iconify-icon>
+          <a href="#" class="button button1  ">Sign in</a>
+          <a href="#" class="button button2 ">Sign up</a>
+        </div>
+
+      </div>
+    </nav>
+    <!-- fixed navbar ..  -->
+    <!-- <nav class="main-navbar navbar py-3 py-lg-0 fixed-navbar ">
+      <div class="container d-flex align-items-center justify-content-between">
+        <a href="#" class="navbar-brand">
+          <img src="./image/logo.svg" alt="Logo" class="img-fluid logo">
+        </a>
+        <div class="d-flex align-items-center gap-4 nav-actions">
+          <iconify-icon icon="mdi:cart" class="cart-icon"></iconify-icon>
+          <a href="#" class="button button1  ">Sign in</a>
+          <a href="#" class="button button2 ">Sign up</a>
+        </div>
+
+      </div>
+    </nav> -->
+  </header>
+
+
+  <main>
+    <div class="container mb-5">
+      <div class="row mb-4 align-items-center main-row">
+        <div class="col-lg-7 col-12 order-0">
+          <h2 class="main-heading">Fast, Fresh <br>
+            & Right <span class="text-dark">To Your Door</span></h2>
+          <p class="main-para">Order dishes from favorite restaurants near you.</p>
+          <form action="#" class="d-flex main-form justify-content-between" style="border: 1px solid #e10101;">
+            <div class="d-flex align-items-center location-input justify-content-between">
+              <input type="text" placeholder="Enter your delivery location"
+                style="border: none; border-radius: 10px; margin-left: 15px;">
+              <div>
+                <a href="#" id="locate-icon" class=" d-flex align-items-center gap-1"
+                  style="color: #da0909c9; text-decoration: none; font-weight: 500; margin-right: 10px; padding: 3px 6px; border-radius: 8px;">
+                  <iconify-icon icon="material-symbols:my-location-outline-rounded" width="24"
+                    height="24"></iconify-icon>
+                  <span>locate me</span>
+                </a>
+              </div>
+            </div>
+            <button class="button form-btn d-block" type="submit">Find Food</button>
+          </form>
+          <!-- <div class="row form-input">
+            <div class="col-lg-8 col-8">
+              <input class="form-control" type="text" name="loction" placeholder="Enter your delivery location">
+            </div>
+            <div class="col-lg-4 col-4">
+              <button >Find Food</button>
+            </div>
+          </div> -->
+        </div>
+        <div class="col-lg-5 col-12 order-1">
+          <img src="./image/hero-2.webp" alt="Hero Image" class="img-fluid hero-img">
+        </div>
+      </div>
+      <div class="carousel-section mb-5">
+        <h2>Favourite Cuisines</h2>
+        <div class="slider d-flex justify-content-center gap-4">
+          <div class="carousel-card"><img src="./image/food 1.png" alt=""></div>
+          <div class="carousel-card"><img src="./image/food 1.png" alt=""></div>
+          <div class="carousel-card"><img src="./image/food 1.png" alt=""></div>
+          <div class="carousel-card"><img src="./image/food 1.png" alt=""></div>
+          <div class="carousel-card"><img src="./image/food 1.png" alt=""></div>
+        </div>
+      </div>
+
+      <!-- about section -->
+
+      <div class="row align-item-center about-section justify-content-center mb-5">
+        <div class="col-lg-6 col-12 row common ">
+          <div class="col-4">
+            <img src="./image/ser 1.webp" class="img-fluid rounded-3" alt="">
+          </div>
+          <div class="col-8" id="about-text">
+            <h5>List Your Restaurant on Foodi</h5>
+            <p>Would you like millions of new customers to enjoy your amazing food and groceries? Let's start our
+              partnership today!</p>
+            <a href="#" class="btn">Become a Partner</a>
+          </div>
+        </div>
+        <div class="col-lg-6 col-12 row  common">
+          <div class="col-4">
+            <img src="./image/foodie hero.webp" class="img-fluid rounded-3" alt="">
+          </div>
+          <div class="col-8" id="about-text">
+            <h5>List Your Restaurant on Foodi</h5>
+            <p>Would you like millions of new customers to enjoy your amazing food and groceries? Let's start our
+              partnership today!</p>
+            <a href="#" class="btn">Become a Partner</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- service section -->
+      <div class="row align-item-center service-section justify-content-center  mb-5">
+        <div class="col-lg-4 col-12 service text-center">
+          <div class="image mb-3">
+            <img src="./image/delivery.be81f682.svg" alt="">
+          </div>
+          <div class="content ">
+            <h5 class="mb-2 ">Super fast Delivery</h5>
+            <p>Faster than your cravings can blink. Experience the super-fast delivery and get fresh food.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-12 service text-center">
+          <div class="image mb-3">
+            <img src="./image/location.bf59f976.svg" alt="">
+          </div>
+          <div class="content ">
+            <h5 class="mb-2 ">Super fast Delivery</h5>
+            <p>Faster than your cravings can blink. Experience the super-fast delivery and get fresh food.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-12 service text-center">
+          <div class="image mb-3">
+            <img src="./image/mobile.73da0fee.svg" alt="">
+          </div>
+          <div class="content ">
+            <h5 class="mb-2 ">Super fast Delivery</h5>
+            <p>Faster than your cravings can blink. Experience the super-fast delivery and get fresh food.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- app download section  -->
+    <div class="app-download-section">
+      <div class="container">
+        <div class="row align-item-center scanner-area justify-content-lg-between justify-content-center  mb-5">
+          <div class="col-lg-6 common2 col-12">
+            <div class="content">
+              <h4>For better experience, Download the Foodi app now</h4>
+              <div class="img mt-lg-5">
+                <img src="./image/google-play.b18c2a61.svg" class="mb-3 mb-lg-0" alt="">
+                <img src="./image/app-store.89469932.svg" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 common2 d-none d-lg-block">
+            <div class="content2 p-4  ">
+              <div class="img2">
+                <img class="img-fluid " src="./image/qr-code.9111b0a2.svg" alt="">
+              </div>
+              <p class="mt-3">Scan to Download</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- deliver-to section -->
+
+    <section class="deliver-to-section">
+      <div class="container">
+        <h2 class="text-start  mb-5">We deliver to:</h2>
+        <div class="row">
+          <!-- Location 1 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image"
+                src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Dhaka">
+              <div class="location-overlay">
+                <h5>Dhaka</h5>
+                <p>179 Restaurants</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location 2 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image"
+                src="https://images.unsplash.com/photo-1512341689857-198e7e2f3ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Chittagong">
+              <div class="location-overlay">
+                <h5>Chittagong</h5>
+                <p>92 Restaurants</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location 3 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image"
+                src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Sylhet">
+              <div class="location-overlay">
+                <h5>Sylhet</h5>
+                <p>64 Restaurants</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location 4 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image"
+                src="https://images.unsplash.com/photo-1580651315530-69c8e0026377?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Rajshahi">
+              <div class="location-overlay">
+                <h5>Rajshahi</h5>
+                <p>47 Restaurants</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location 5 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image"
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Khulna">
+              <div class="location-overlay">
+                <h5>Khulna</h5>
+                <p>38 Restaurants</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location 6 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image"
+                src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Barisal">
+              <div class="location-overlay">
+                <h5>Barisal</h5>
+                <p>29 Restaurants</p>
+              </div>
+            </div>
+          </div>
+          <!-- Location 7 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image" src="./image/location1.jpg" alt="Barisal">
+              <div class="location-overlay">
+                <h5>Rangamati</h5>
+                <p>5 Restaurants</p>
+              </div>
+            </div>
+          </div>
+          <!-- Location 8 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+            <div class="location-card">
+              <img class="location-image" src="./image/location2.jpg" alt="Mirshrai">
+              <div class="location-overlay">
+                <h5>Mirshrai</h5>
+                <p>29 Restaurants</p>
+              </div>
+            </div>
+          </div>
+          <h6 class="text-center showMore">
+            <a href="#">Show More Location ...</a>
+          </h6>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row align-item-center justify-content-between">
+          <div class="col-2">
+            <a href="/"><img class="img-fluid f-logo" src="./image/logo.svg" alt=""></a>
+          </div>
+          <div class="social-media col-6 text-end">
+            <a href="#" class="me-lg-2 me-1 p-lg-2 p-1 border-1 border-danger rounded-1"><iconify-icon
+                icon="mdi:facebook" width="30" height="30"></iconify-icon></a>
+            <a href="#" class="me-lg-2 me-1 p-lg-2 p-1 border-1 border-danger rounded-1"><iconify-icon
+                icon="mdi:twitter" width="30" height="30"></iconify-icon></a>
+            <a href="#" class="me-lg-2 me-1 p-lg-2 p-1 border-1 border-danger rounded-1"><iconify-icon
+                icon="mdi:instagram" width="30" height="30"></iconify-icon></a>
+            <a href="#" class="me-lg-2 me-1 p-lg-2 p-1 border-1 border-danger rounded-1"><iconify-icon
+                icon="mdi:linkedin" width="30" height="30"></iconify-icon></a>
+          </div>
+        </div>
+        <div class="f-para">
+          <h5>Order food from the best restaurants and shops with Foodi Bangladesh</h5>
+          <p class="mt-3 mb-4">Bangladesh’s leading food delivery app with over 5000+ restaurants along with amazing
+            deals and services. Discover a world of culinary delights and flavorful experiences with Foodi, your
+            ultimate food destination. We specialize and offer four different services which include – super-fast
+            delivery, on-time food pick-up, delightful dine-in experience, and last but not least, flowers will be
+            delivered to your doorstep on special occasions for your loved ones.</p>
+        </div>
+        <div class="border-bottom"></div>
+
+        <div class="row align-items-center justify-content-start mt-4 fw-light text-black">
+          <div class="col-lg-6 col-12 row align-items-baseline justify-content-start ">
+            <div class="col-lg-6 col-12">
+              <p>© Copyright 2025 Foodi Express Limited. All rights reserved.</p>
+            </div>
+            <div class="col-lg-6  col-6">
+              <ul class="list-unstyled f-link">
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Press</a></li>
+                <li><a href="#">How foodi works</a></li>
+                <li><a href="#">Download Appa</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Help and support</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6 col-12 row align-items-center justify-content-start">
+            <div class="col-lg-6 col-6">
+              <ul class="list-unstyled f-link">
+                <li><a href="#"> Food delivery</a></li>
+                <li><a href="#"> Pick-up </a></li>
+                <li><a href="#"> Dine-in</a></li>
+                <li><a href="#">Flowers delivery </a></li>
+                <li><a href="#"> Super foodi subscription </a></li>
+                <li><a href="#"> Foodi deals</a></li>
+                <li><a href="#"> Reward programms</a></li>
+                <li><a href="#"> Terms Of Referral and Condition</a></li>
+              </ul>
+            </div>
+            <div class="col-lg-6 col-6">
+              <ul class="list-unstyled f-link">
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Press</a></li>
+                <li><a href="#">How foodi works</a></li>
+                <li><a href="#">Download Appa</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Help and support</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <!-- <script src="./js file/slick.min.js"></script> -->
+  <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="./js file/bootstrap.bundle.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('.slider').slick({
+        infinite: true,
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 2000,
+        arrows: true,
+      });
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      const fixedNavbar = document.querySelector('.fixed-navbar');
+      const scrollPositionElement = document.getElementById('scrollPosition');
+      const scrollProgress = document.getElementById('scrollProgress');
+      const progressText = document.getElementById('progressText');
+
+      window.addEventListener('scroll', function () {
+        const scrollY = window.scrollY || document.documentElement.scrollTop;
+
+        scrollPositionElement.textContent = scrollY;
+
+        const progress = Math.min((scrollY / 700) * 100, 100);
+        scrollProgress.style.width = progress + '%';
+        progressText.textContent = Math.round(progress) + '%';
+
+        if (scrollY > 700) {
+          fixedNavbar.classList.add('show');
+          document.body.classList.add('has-fixed-navbar');
+        } else {
+          fixedNavbar.classList.remove('show');
+          document.body.classList.remove('has-fixed-navbar');
+        }
+      });
+    });
+
+  </script>
+</body>
+
+</html>
